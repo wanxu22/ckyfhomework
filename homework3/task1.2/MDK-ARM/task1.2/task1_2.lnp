@@ -1,9 +1,9 @@
 --cpu Cortex-M3
 "task1.2\startup_stm32f103xb.o"
+"task1.2\crcs.o"
 "task1.2\main.o"
 "task1.2\stm32f1xx_it.o"
 "task1.2\stm32f1xx_hal_msp.o"
-"task1.2\crcs.o"
 "task1.2\usb_device.o"
 "task1.2\usbd_desc.o"
 "task1.2\usbd_cdc_if.o"
